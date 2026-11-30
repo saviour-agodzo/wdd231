@@ -7,7 +7,16 @@
     <meta name="description"
         content="Explore cultural, historic, shopping, and recreation destinations around Accra, Ghana, with the Coastal Valley Chamber of Commerce.">
     <meta name="author" content="Saviour Agodzo">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Discover Accra | Coastal Valley Chamber">
+    <meta property="og:description"
+        content="Explore historic landmarks, cultural centers, markets, and coastal places in Accra with the Coastal Valley Chamber.">
+    <meta property="og:image" content="https://saviour-agodzo.github.io/wdd231/chamber/images/chamber-share.png">
+    <meta property="og:url" content="https://saviour-agodzo.github.io/wdd231/chamber/discover.html">
+
     <title>Discover Accra | Coastal Valley Chamber</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -18,6 +27,7 @@
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
     <link rel="stylesheet" href="styles/discover.css">
+
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/date.js" defer></script>
     <script type="module" src="scripts/discover.js"></script>
@@ -31,10 +41,19 @@
                 <path d="M12 47h40v5H12zm4-6V25h7v16zm12 0V17h7v24zm12 0V22h7v19zM11 20 32 8l21 12v3H11z"
                     fill="#102c3a"></path>
             </svg>
-            <span><strong>Coastal Valley</strong><small>Chamber of Commerce</small></span>
+            <span>
+                <strong>Coastal Valley</strong>
+                <small>Chamber of Commerce</small>
+            </span>
         </a>
+
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
-            aria-controls="primary-nav"><span></span><span></span><span></span></button>
+            aria-controls="primary-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
         <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a class="active" href="discover.html" aria-current="page">Discover</a>
@@ -81,9 +100,12 @@
     <footer class="site-footer">
         <div class="footer-contact">
             <a class="footer-brand" href="index.html">Coastal Valley Chamber</a>
-            <address>100 Market Street<br>Coastal Valley, Ghana<br><a
-                    href="mailto:info@coastalvalleychamber.example">info@coastalvalleychamber.example</a><br><a
-                    href="tel:+233302555010">+233 30 255 5010</a></address>
+            <address>
+                100 Market Street<br>
+                Coastal Valley, Ghana<br>
+                <a href="mailto:info@coastalvalleychamber.example">info@coastalvalleychamber.example</a><br>
+                <a href="tel:+233302555010">+233 30 255 5010</a>
+            </address>
         </div>
         <div class="footer-meta">
             <p>© <span id="currentyear"></span> Coastal Valley Chamber</p>
