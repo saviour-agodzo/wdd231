@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Explore cultural, historic, shopping, and recreation destinations around Accra, Ghana, with the Coastal Valley Chamber of Commerce.">
+    <meta name="author" content="Saviour Agodzo">
+    <title>Discover Accra | Coastal Valley Chamber</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Coastal Valley Chamber home">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                <rect width="64" height="64" rx="16" fill="#e2ae4b"></rect>
+                <path d="M12 47h40v5H12zm4-6V25h7v16zm12 0V17h7v24zm12 0V22h7v19zM11 20 32 8l21 12v3H11z"
+                    fill="#102c3a"></path>
+            </svg>
+            <span><strong>Coastal Valley</strong><small>Chamber of Commerce</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="primary-nav"><span></span><span></span><span></span></button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a class="active" href="discover.html" aria-current="page">Discover</a>
+            <a href="directory.html">Directory</a>
+            <a href="join.html">Join</a>
+        </nav>
+    </header>
+
+    <main class="discover-main">
+        <section class="intro discover-intro" aria-labelledby="discover-title">
+            <p class="eyebrow">People, places, and opportunity</p>
+            <h1 id="discover-title">Discover Accra</h1>
+            <p>Explore historic landmarks, cultural centers, markets, and coastal places that make Ghana’s capital a
+                vibrant place to live, visit, and do business.</p>
+        </section>
+
+        <p class="visit-message" id="visit-message" role="status" aria-live="polite">Checking your last visit…</p>
+
+        <section class="discover-section" aria-labelledby="places-title">
+            <div class="discover-section-heading">
+                <div>
+                    <p class="eyebrow">A guide to the area</p>
+                    <h2 id="places-title">Places of interest</h2>
+                </div>
+                <p>Plan a visit and get to know the wider Accra community.</p>
+            </div>
+
+            <div class="discover-grid" id="discover-grid" aria-live="polite" aria-busy="true">
+                <p class="discover-status" id="discover-status">Loading places…</p>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="place-dialog" id="place-dialog" aria-labelledby="dialog-title">
+        <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close details">×</button>
+        </form>
+        <p class="eyebrow">Accra destination</p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-details"></p>
+        <p id="dialog-address" class="dialog-address"></p>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="footer-contact">
+            <a class="footer-brand" href="index.html">Coastal Valley Chamber</a>
+            <address>100 Market Street<br>Coastal Valley, Ghana<br><a
+                    href="mailto:info@coastalvalleychamber.example">info@coastalvalleychamber.example</a><br><a
+                    href="tel:+233302555010">+233 30 255 5010</a></address>
+        </div>
+        <div class="footer-meta">
+            <p>© <span id="currentyear"></span> Coastal Valley Chamber</p>
+            <p>Saviour Agodzo | WDD 231</p>
+            <p>Last modified: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+
+</html>
