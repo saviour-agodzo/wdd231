@@ -1,0 +1,105 @@
+@media (min-width: 48rem) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .primary-nav {
+        position: static;
+        display: flex;
+        align-items: center;
+        gap: .25rem;
+        padding: 0;
+    }
+
+    .primary-nav a {
+        min-width: 5.5rem;
+        text-align: center;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1.15fr) minmax(18rem, .85fr);
+        gap: 2.5rem;
+        padding-block: 3.5rem;
+    }
+
+    .hero-art {
+        min-height: 19rem;
+    }
+
+    .workflow-illustration {
+        grid-template-columns: minmax(0, .8fr) minmax(20rem, 1.2fr);
+        gap: 2rem;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.2rem;
+    }
+
+    .section-heading {
+        flex-direction: row;
+        align-items: end;
+        justify-content: space-between;
+    }
+
+    .callout {
+        grid-template-columns: 1fr auto;
+        padding: 1.7rem 2rem;
+    }
+
+    .callout .button {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+
+    .tip-controls {
+        grid-template-columns: minmax(12rem, 1fr) minmax(12rem, .8fr) auto;
+        align-items: end;
+    }
+
+    .tip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .provider-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(20rem, .9fr);
+        align-items: start;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-grid .full-width {
+        grid-column: 1 / -1;
+    }
+
+    .confirmation-panel dl {
+        grid-template-columns: minmax(9rem, .3fr) 1fr;
+        gap: .3rem 1rem;
+    }
+
+    .site-footer {
+        grid-template-columns: 1fr auto;
+        align-items: start;
+        padding-block: 2rem;
+    }
+
+    .footer-meta {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 68rem) {
+    .hero {
+        min-height: 32rem;
+    }
+
+    .tip-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .tip-dialog {
+        padding: 2rem;
+    }
+}

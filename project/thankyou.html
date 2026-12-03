@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Review the bookkeeping inquiry details you submitted to ClearLedger.">
+    <meta name="author" content="Saviour Agodzo">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Inquiry Confirmation | ClearLedger">
+    <meta property="og:description" content="Review a bookkeeping inquiry submitted to ClearLedger.">
+    <meta property="og:image" content="https://saviour-agodzo.github.io/wdd231/project/images/share-card.svg">
+    <meta property="og:url" content="https://saviour-agodzo.github.io/wdd231/project/thankyou.html">
+    <title>Inquiry Confirmation | ClearLedger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/site.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="ClearLedger home"><span class="brand-mark"
+                aria-hidden="true">CL</span><span><span class="brand-name">ClearLedger</span><span
+                    class="brand-tagline">Small-business bookkeeping</span></span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="primary-nav"><span></span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="tips.html">Recordkeeping Tips</a><a href="providers.html">Choose a Bookkeeper</a></nav>
+    </header>
+    <main id="main">
+        <section class="confirmation-panel" aria-labelledby="confirmation-title">
+            <p class="eyebrow">Inquiry form</p>
+            <h1 id="confirmation-title">Inquiry summary</h1>
+            <p id="confirmation-message" role="status">Reading the submitted form details…</p>
+            <dl>
+                <dt>Name</dt>
+                <dd id="submitted-name"></dd>
+                <dt>Business</dt>
+                <dd id="submitted-business"></dd>
+                <dt>Email</dt>
+                <dd id="submitted-email"></dd>
+                <dt>Service interest</dt>
+                <dd id="submitted-interest"></dd>
+                <dt>Message</dt>
+                <dd id="submitted-message"></dd>
+                <dt>Submitted</dt>
+                <dd id="submitted-date"></dd>
+            </dl>
+            <a class="button" href="index.html">Return to ClearLedger</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><a class="footer-brand" href="index.html">ClearLedger</a>
+            <address>Educational bookkeeping guidance for small businesses.</address>
+        </div>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="siteplan.html">Site plan</a></li>
+        </ul>
+        <p class="footer-meta">© <span id="current-year"></span> Saviour Agodzo · WDD 231 · Last modified: <span
+                id="last-modified"></span></p>
+        <!-- <p class="footer-meta video-pending" data-video-url="">Video demonstration: add your public 3–5 minute video URL
+            here before submission.</p> -->
+        <p class="footer-meta video-pending" data-video-url="https://youtu.be/5l9t0l26Q4A?si=55Wjk4rvmD7wjdSX">
+            Video demonstration: add your public 3–5 minute video URL here before submission.
+        </p>
+    </footer>
+</body>
+
+</html>

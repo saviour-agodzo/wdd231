@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Learn how to compare bookkeeping providers, prepare questions, and send a small-business bookkeeping inquiry.">
+    <meta name="author" content="Saviour Agodzo">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Choose a Bookkeeper | ClearLedger">
+    <meta property="og:description"
+        content="Compare bookkeeping services and prepare questions before contacting a provider for your small business.">
+    <meta property="og:image" content="https://saviour-agodzo.github.io/wdd231/project/images/share-card.svg">
+    <meta property="og:url" content="https://saviour-agodzo.github.io/wdd231/project/providers.html">
+    <title>Choose a Bookkeeper | ClearLedger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/site.js" defer></script>
+    <script src="scripts/providers.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="ClearLedger home"><span class="brand-mark"
+                aria-hidden="true">CL</span><span><span class="brand-name">ClearLedger</span><span
+                    class="brand-tagline">Small-business bookkeeping</span></span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+            aria-controls="primary-nav"><span></span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="tips.html">Recordkeeping Tips</a><a href="providers.html"
+                aria-current="page">Choose a Bookkeeper</a>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-intro" aria-labelledby="providers-title">
+            <p class="eyebrow">Find a good working fit</p>
+            <h1 id="providers-title">Choose a bookkeeping provider</h1>
+            <p>Start with the work your business needs, then compare providers’ experience, communication, security
+                practices, and service boundaries.</p>
+        </section>
+
+        <section class="section" id="services" aria-labelledby="services-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Know what to ask for</p>
+                    <h2 id="services-title">Common bookkeeping services</h2>
+                </div>
+                <p>Service scope differs by provider. Ask what is included and how work will be reviewed.</p>
+            </div>
+            <div class="card-grid">
+                <article class="panel"><span class="feature-icon" aria-hidden="true">01</span>
+                    <h3>Transaction organization</h3>
+                    <p>Recording and categorizing business activity from the documents and account information you
+                        provide.</p>
+                </article>
+                <article class="panel"><span class="feature-icon" aria-hidden="true">02</span>
+                    <h3>Reconciliations</h3>
+                    <p>Comparing recorded activity with bank or card statements and identifying items that need
+                        clarification.</p>
+                </article>
+                <article class="panel"><span class="feature-icon" aria-hidden="true">03</span>
+                    <h3>Reporting and handoff</h3>
+                    <p>Preparing agreed summaries and organizing records for the owner, manager, or tax professional.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section provider-grid" id="questions" aria-label="Provider comparison guide and inquiry form">
+            <div class="panel">
+                <p class="eyebrow">Compare thoughtfully</p>
+                <h2>Questions to ask a bookkeeper</h2>
+                <ul class="checklist">
+                    <li>What business types and bookkeeping tools have you worked with?</li>
+                    <li>Which tasks are included, and which are outside the service?</li>
+                    <li>How often will we communicate and review reports?</li>
+                    <li>How do you protect account access and financial documents?</li>
+                    <li>Who reviews the work, and how are corrections handled?</li>
+                    <li>What records should I prepare before we begin?</li>
+                    <li>How are fees, billing dates, and ending the service handled?</li>
+                </ul>
+                <p class="notice">Bookkeeping and tax preparation are different services. Ask whether a provider offers
+                    tax advice or preparation and what qualifications apply in your location.</p>
+            </div>
+
+            <section class="contact-panel" id="contact" aria-labelledby="contact-title">
+                <p class="eyebrow">Prepare an inquiry</p>
+                <h2 id="contact-title">What support are you looking for?</h2>
+                <p class="form-note">This demonstration form displays the submitted details on a confirmation page. Do
+                    not enter passwords, bank account numbers, or other sensitive financial data.</p>
+                <p class="required-note">Fields marked required must be completed.</p>
+                <form id="contact-form" method="get" action="thankyou.html">
+                    <div class="form-grid">
+                        <label for="first-name">First name <span aria-hidden="true">*</span><input id="first-name"
+                                name="first-name" type="text" autocomplete="given-name" required></label>
+                        <label for="last-name">Last name <span aria-hidden="true">*</span><input id="last-name"
+                                name="last-name" type="text" autocomplete="family-name" required></label>
+                        <label for="business-name" class="full-width">Business name <span
+                                aria-hidden="true">*</span><input id="business-name" name="business-name" type="text"
+                                autocomplete="organization" required></label>
+                        <label for="email" class="full-width">Email address <span aria-hidden="true">*</span><input
+                                id="email" name="email" type="email" autocomplete="email" required></label>
+                        <label for="interest" class="full-width">Service you want to discuss <span
+                                aria-hidden="true">*</span>
+                            <select id="interest" name="interest" required>
+                                <option value="" selected disabled>Select a service</option>
+                                <option value="Transaction organization">Transaction organization</option>
+                                <option value="Reconciliations">Reconciliations</option>
+                                <option value="Monthly reports">Monthly reports</option>
+                                <option value="Not sure yet">Not sure yet</option>
+                            </select>
+                        </label>
+                        <label for="message" class="full-width">What would you like to ask? <textarea id="message"
+                                name="message" rows="5" maxlength="600"
+                                placeholder="Describe the type of help you are looking for. Do not include sensitive account details."></textarea></label>
+                        <input type="hidden" name="submitted-at" id="submitted-at">
+                        <button class="button form-submit full-width" type="submit">Continue to confirmation</button>
+                    </div>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><a class="footer-brand" href="index.html">ClearLedger</a>
+            <address>Educational bookkeeping guidance for small businesses.</address>
+        </div>
+        <ul class="footer-links">
+            <li><a href="attributions.html">Attributions</a></li>
+            <li><a href="siteplan.html">Site plan</a></li>
+        </ul>
+        <p class="footer-meta">© <span id="current-year"></span> Saviour Agodzo · WDD 231 · Last modified: <span
+                id="last-modified"></span></p>
+        <!-- <p class="footer-meta video-pending" data-video-url="">Video demonstration: add your public 3–5 minute video URL
+            here before submission.</p> -->
+        <p class="footer-meta video-pending" data-video-url="https://youtu.be/5l9t0l26Q4A?si=55Wjk4rvmD7wjdSX">
+            Video demonstration: add your public 3–5 minute video URL here before submission.
+        </p>
+    </footer>
+</body>
+
+</html>

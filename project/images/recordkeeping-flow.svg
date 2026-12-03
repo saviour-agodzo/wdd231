@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">A simple recordkeeping workflow</title>
+  <desc id="desc">Capture documents, organize transactions, then review a monthly summary.</desc>
+  <rect width="600" height="400" rx="28" fill="#f7f5ef"/>
+  <path d="M175 195h250" stroke="#176b67" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 15"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(55 86)">
+      <rect width="140" height="208" rx="18" fill="#fffefa" stroke="#d8dedb" stroke-width="3"/>
+      <path d="M38 42h48l20 20v92H38z" fill="#e5efea" stroke="#176b67" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M86 42v24h20M50 84h44M50 102h44M50 120h30" fill="none" stroke="#176b67" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="70" cy="177" r="18" fill="#e4b65a"/><text x="70" y="184" font-size="20" font-weight="700" fill="#17324d">1</text>
+      <text x="70" y="238" font-size="17" font-weight="700" fill="#17324d">CAPTURE</text>
+    </g>
+    <g transform="translate(230 86)">
+      <rect width="140" height="208" rx="18" fill="#fffefa" stroke="#d8dedb" stroke-width="3"/>
+      <rect x="32" y="45" width="76" height="89" rx="8" fill="#e5efea" stroke="#176b67" stroke-width="4"/>
+      <path d="M48 66h44M48 82h44M48 98h28M48 115h44" stroke="#176b67" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="70" cy="177" r="18" fill="#e4b65a"/><text x="70" y="184" font-size="20" font-weight="700" fill="#17324d">2</text>
+      <text x="70" y="238" font-size="17" font-weight="700" fill="#17324d">ORGANIZE</text>
+    </g>
+    <g transform="translate(405 86)">
+      <rect width="140" height="208" rx="18" fill="#fffefa" stroke="#d8dedb" stroke-width="3"/>
+      <path d="M37 130V98h18v32M62 130V70h18v60M87 130V51h18v79" fill="#e4b65a" stroke="#176b67" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M34 136h76" stroke="#17324d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="70" cy="177" r="18" fill="#e4b65a"/><text x="70" y="184" font-size="20" font-weight="700" fill="#17324d">3</text>
+      <text x="70" y="238" font-size="17" font-weight="700" fill="#17324d">REVIEW</text>
+    </g>
+  </g>
+</svg>

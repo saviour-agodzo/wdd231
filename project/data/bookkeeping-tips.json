@@ -1,0 +1,137 @@
+[
+    {
+        "id": "separate-accounts",
+        "category": "Organization",
+        "title": "Separate business and personal activity",
+        "frequency": "At setup and ongoing",
+        "summary": "Use clearly identified business accounts and payment methods so business transactions are easier to review.",
+        "nextStep": "Review the last month of transactions and flag any personal charges that need to be discussed with your bookkeeper.",
+        "details": "Keeping business activity distinct improves clarity in your records. The right setup depends on your business structure and local requirements, so ask a qualified professional when unsure."
+    },
+    {
+        "id": "record-promptly",
+        "category": "Daily",
+        "title": "Record transactions while they are fresh",
+        "frequency": "Daily or after transactions",
+        "summary": "Enter sales, purchases, deposits, and payments promptly instead of relying on memory at month end.",
+        "nextStep": "Set a short recurring calendar reminder to enter or review transactions.",
+        "details": "Prompt entry makes it easier to match a transaction with its receipt, invoice, or deposit information and to notice missing details."
+    },
+    {
+        "id": "save-documents",
+        "category": "Organization",
+        "title": "Keep supporting documents with transactions",
+        "frequency": "As documents arrive",
+        "summary": "Save receipts, paid bills, invoices, deposit slips, and statements in an orderly, secure system.",
+        "nextStep": "Choose one folder structure for the current year and apply it consistently.",
+        "details": "Supporting documents help explain the amounts entered in your books. The IRS describes examples of business documents and recordkeeping practices in its small-business guidance."
+    },
+    {
+        "id": "income-source",
+        "category": "Daily",
+        "title": "Identify the source of each deposit",
+        "frequency": "When income is received",
+        "summary": "Add a note or reference for each deposit so you can distinguish customer payments, loans, owner contributions, and other sources.",
+        "nextStep": "Add a source or customer reference field to your transaction notes.",
+        "details": "A deposit total alone may not explain why money entered the account. A clear source description makes later review and reconciliation easier."
+    },
+    {
+        "id": "consistent-categories",
+        "category": "Organization",
+        "title": "Use consistent expense categories",
+        "frequency": "During transaction review",
+        "summary": "Apply the same category to similar business costs and review uncategorized transactions regularly.",
+        "nextStep": "Write a short guide to the categories you use and ask your bookkeeper to review it.",
+        "details": "Consistent labels make monthly summaries easier to compare. Categories should fit your business and accounting approach; avoid treating this guide as tax advice."
+    },
+    {
+        "id": "bank-reconcile",
+        "category": "Monthly",
+        "title": "Reconcile the business bank account",
+        "frequency": "Monthly",
+        "summary": "Compare the transactions in your books with the bank statement and investigate unmatched items.",
+        "nextStep": "Set a monthly close date and gather the statement and transaction records before reconciling.",
+        "details": "Reconciliation helps identify missing entries, duplicate entries, timing differences, and potential errors. Record explanations for any differences you resolve."
+    },
+    {
+        "id": "card-reconcile",
+        "category": "Monthly",
+        "title": "Reconcile business credit cards",
+        "frequency": "Monthly",
+        "summary": "Match each card statement charge and payment to an entry in your books.",
+        "nextStep": "Collect receipts for statement lines that do not already have supporting documents attached.",
+        "details": "Reviewing card accounts regularly helps ensure charges are recorded in the correct period and business category."
+    },
+    {
+        "id": "open-invoices",
+        "category": "Weekly",
+        "title": "Review unpaid customer invoices",
+        "frequency": "Weekly",
+        "summary": "Check which invoices are open, recently due, or need a follow-up according to your normal process.",
+        "nextStep": "Create a simple list with invoice number, customer, issue date, due date, and amount.",
+        "details": "A regular review gives you a clearer view of expected receipts and helps prevent invoices from being overlooked. Follow your agreed customer terms when contacting clients."
+    },
+    {
+        "id": "bills-calendar",
+        "category": "Weekly",
+        "title": "Track upcoming bills and recurring costs",
+        "frequency": "Weekly",
+        "summary": "Keep a current list of expected payments, due dates, and the account or method used to pay them.",
+        "nextStep": "Add recurring bills to a calendar and review upcoming due dates once a week.",
+        "details": "A bill calendar can support cash-flow planning and help you avoid missed payments. Update it when a supplier changes a date or amount."
+    },
+    {
+        "id": "payroll-records",
+        "category": "Security",
+        "title": "Organize payroll records securely",
+        "frequency": "Each pay period",
+        "summary": "Keep payroll summaries and supporting records in a restricted, well-organized location.",
+        "nextStep": "Check who can access payroll files and remove access that is no longer needed.",
+        "details": "Payroll information is sensitive. Follow applicable retention and privacy rules for your location, and ask a qualified payroll or tax professional about specific requirements."
+    },
+    {
+        "id": "cash-log",
+        "category": "Daily",
+        "title": "Maintain a cash receipt and payment log",
+        "frequency": "Daily when cash is used",
+        "summary": "Record the date, amount, purpose, and supporting receipt for cash transactions.",
+        "nextStep": "Use a numbered receipt or log entry for each cash transaction and compare the total to deposits.",
+        "details": "Cash transactions can be difficult to reconstruct later. A contemporaneous log and supporting documents help explain how the amount was calculated."
+    },
+    {
+        "id": "file-names",
+        "category": "Organization",
+        "title": "Use predictable digital file names",
+        "frequency": "Whenever you save a file",
+        "summary": "Use a consistent format for digital receipts and invoices so they are searchable later.",
+        "nextStep": "Try a pattern such as date, supplier or customer, document type, and reference number.",
+        "details": "A simple convention reduces duplicate files and makes it easier for you or your bookkeeper to locate documents. Avoid including unnecessary personal information in file names."
+    },
+    {
+        "id": "month-close",
+        "category": "Monthly",
+        "title": "Create a monthly close checklist",
+        "frequency": "Monthly",
+        "summary": "List the routine steps you complete before considering a month’s records ready for review.",
+        "nextStep": "Include bank and card reconciliations, open invoices, unpaid bills, and unresolved questions.",
+        "details": "A repeatable close process helps you notice unfinished work and creates a consistent handoff to an accountant or bookkeeper."
+    },
+    {
+        "id": "secure-backup",
+        "category": "Security",
+        "title": "Protect and back up financial records",
+        "frequency": "Ongoing; review monthly",
+        "summary": "Use secure access controls and a backup approach appropriate for your accounting software and business.",
+        "nextStep": "Confirm that backups run, identify who can restore them, and store recovery details securely.",
+        "details": "A backup is useful only if it can be restored. Follow the software provider’s security recommendations and protect access credentials."
+    },
+    {
+        "id": "review-reports",
+        "category": "Monthly",
+        "title": "Review a monthly financial summary",
+        "frequency": "Monthly",
+        "summary": "Look for unusual changes in income, costs, unpaid invoices, and available cash compared with prior periods.",
+        "nextStep": "Write down questions about large changes and discuss them with your bookkeeper or accountant.",
+        "details": "Regular review helps you understand the information in your books. A bookkeeper can help explain how a report was prepared, while accounting and tax decisions may require a qualified professional."
+    }
+]
